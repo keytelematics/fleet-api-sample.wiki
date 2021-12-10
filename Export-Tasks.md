@@ -9,7 +9,7 @@ To export data from the KeyTelematics system an export task needs to be created.
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_menu.png|alt=export_task_menu]]
 
 1. To get started go to the Export Task section in the left hand side menu and click on it
-2. Click on the `+` in the top right hand corner to open the creation dialog
+2. Click on the `+` in the top right hand corner to open the creation modal
 3. Continue with the process for each option until the export task is created and listed in the export tasks section
 
   
