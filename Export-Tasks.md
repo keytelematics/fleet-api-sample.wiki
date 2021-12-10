@@ -1,6 +1,4 @@
-# Export Tasks
-
-To export data from the KeyTelematics system a export task needs to be created. There are 2 options available:
+To export data from the KeyTelematics system an export task needs to be created. There are 2 options available:
 
 - HTTP
 - Firehose
