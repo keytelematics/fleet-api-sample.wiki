@@ -88,7 +88,7 @@ To get the credentials for the HTTP method after creation, select the export tas
 
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_http_4.png|alt=export_task_http_4]]
  
-To show the credentials dialog, click on the `Credentials` button.
+To show the credentials modal, click on the `Credentials` button.
   
   
   
@@ -98,7 +98,7 @@ To show the credentials dialog, click on the `Credentials` button.
   
   
 
-Listed in the dialog are the following:
+Listed in the modal are the following:
 
 - The endpoint required to get the stream data from
 - The api key required for auth against the endpoint to access the stream data
@@ -112,6 +112,6 @@ To get the credentials for the Firehose method after creation, select the export
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_firehose_4.png|alt=export_task_firehose_4]]
 
 
-Listed in the dialog are the following:
+Listed in the modal are the following:
 
 - The AWS IAM policy required in order for the export task to write to the bucket
