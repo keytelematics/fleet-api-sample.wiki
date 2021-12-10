@@ -20,9 +20,9 @@ To export data from the KeyTelematics system an export task needs to be created.
 
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_http.png|alt=export_task_http]]
 
-1. **Name**, enter the name of the export task
-2. **Mode**, select the `HTTP` mode from the list
-3. **Client**, enter the client name and select it from the list
+1. **Name**: enter the name of the export task
+2. **Mode**: select the `HTTP` mode from the list
+3. **Client**: enter the client name and select it from the list
 4. **Next**: Click next
   
   
@@ -31,14 +31,14 @@ To export data from the KeyTelematics system an export task needs to be created.
 
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_http_2.png|alt=export_task_http_2]]
 
-1. **Documents**, select all the documents you want to get data for in the export task
-2. **Document Version**, select in the dropdown `v2 (Latest)` to use the latest version of export task documents
-3. **Assets**, type the asset name in the field or type 'Any Vehicle' to use all Vehicle assets
+1. **Documents**: select all the documents you want to get data for in the export task
+2. **Document Version**: select in the dropdown `v2 (Latest)` to use the latest version of export task documents
+3. **Assets**: type the asset name in the field or type 'Any Vehicle' to use all Vehicle assets
 4. **Next**: Click next
 
 [[https://github.com/keytelematics/fleet-api-sample/blob/main/docs/export_task_http_3.png|alt=export_task_http_3]]
 
-1. **Review**, review all the options chosen in previous steps
+1. **Review**: review all the options chosen in previous steps
 2. **Finish**: To finish the creation process, click `Finish`
 3. **Continue**: The export task is now ready to be consumed with the configured method
 
