@@ -5,6 +5,11 @@ To be able to interact with the Fleet api you need to be authenticated first. Th
 
 Without the `x-access-token` or `x-api-key` headers on api calls will result in the api calls be rejected with `401 Unauthorized` responses.
 
+Install the `@key-telematics/fleet-api-client` NPM package into your project if you have not yet.
+
+```
+npm install @key-telematics/fleet-api-client
+```
 
 ### User Credentials
 
@@ -14,7 +19,14 @@ To setup the username credentials for make sure you have created or use the user
 
 Select or create a `User` you want to use and save the email and password.
 
-Example of usage
+**Example of usage**
+
+First add the required imports:
+```
+import { AuthClient, EntitiesClient } from '@key-telematics/fleet-api-client';
+```
+
+Then add the following:
 ```
 const authClient = new AuthClient({
     url: process.env.KEY_HOST
@@ -37,10 +49,10 @@ The response above will be structured like this
 Now that you have logged in you can use the access token to call the Fleet Api.
 
 ```
- const api = {
+const api = {
     entities: new EntitiesClient({
         url: basePath,
-        accessToken: loginCredentials.accessToken
+        accessToken: response.accessToken
     }),
 };
 
@@ -82,8 +94,14 @@ Make sure to store this key in a safe place as it will not be displayed again af
 
 Now that you have your API key you can start interacting with the api to retrieve the required data for your integration. 
 
-Example of usage
+**Example of usage**
 
+First add the required imports:
+```
+import { EntitiesClient } from '@key-telematics/fleet-api-client';
+```
+
+Then add the following:
 ```
 const api = {
     entities: new EntitiesClient({
@@ -96,5 +114,3 @@ const devices = await api.entities.listDevices('owner-id-here', 0, 100);
 
 console.log(devices);
 ```
-
-**NOTE** - Be sure to add the `@key-telematics/fleet-api-client` NPM package to make use of the `EntitiesClient` object.
