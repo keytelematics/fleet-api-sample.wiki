@@ -15,6 +15,21 @@ Before any data can be retrieved from the export task you need to have the api k
 - Query string Parameter and
 - HTTP Header
 
+### Querystring Parameter
+A query parameter called token must be added containing the the API key.
+
+```
+https://export.us1.kt1.io/v2/stream?token=b5d73d4562a057f9ea14d0d56278055c1
+```
+
+### HTTP Header
+A header must be added called x-access-token containing the API key.
+
+```
+GET /v2/stream HTTP/1.1
+x-access-token: 6b3e159c04c240c2a4483f2a357a834e
+host: export.us1.kt1.io
+```
 
 ## Credentials
 
@@ -45,22 +60,6 @@ To get the credentials for the Firehose method after creation, select the export
 Listed in the modal are the following:
 
 - The AWS IAM policy required in order for the export task to write to the bucket
-
-### Querystring Parameter
-A query parameter called token must be added containing the the API key.
-
-```
-https://export.us1.kt1.io/v2/stream?token=b5d73d4562a057f9ea14d0d56278055c1
-```
-
-### HTTP Header
-A header must be added called x-access-token containing the API key.
-
-```
-GET /v2/stream HTTP/1.1
-x-access-token: 6b3e159c04c240c2a4483f2a357a834e
-host: export.us1.kt1.io
-```
 
 ## Implementation
 To export data from the KeyTelematics system an export task needs to be created. There are two options available:
