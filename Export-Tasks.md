@@ -16,7 +16,37 @@ Before any data can be retrieved from the export task you need to have the api k
 - HTTP Header
 
 
-### Query string Parameter
+## Credentials
+
+### HTTP Credentials
+
+To get the credentials for the HTTP method after creation, select the export task from the list. To the right the details for the task will be shown with a `Credentials` button.
+
+[[images/export_task_http_4.png|alt=export_task_http_4]]
+ 
+To show the credentials modal, click on the `Credentials` button.
+
+[[images/export_task_http_5.png|alt=export_task_http_5]]
+
+Listed in the modal are the following:
+
+- The endpoint required to get the stream data from
+- The api key required for auth against the endpoint to access the stream data
+
+
+### Firehose Credentials
+
+To get the credentials for the Firehose method after creation, select the export task from the list. To the right the details for the task will be shown with a `Credentials` button.
+
+
+[[images/export_task_firehose_4.png|alt=export_task_firehose_4]]
+
+
+Listed in the modal are the following:
+
+- The AWS IAM policy required in order for the export task to write to the bucket
+
+### Querystring Parameter
 A query parameter called token must be added containing the the API key.
 
 ```
@@ -32,9 +62,7 @@ x-access-token: 6b3e159c04c240c2a4483f2a357a834e
 host: export.us1.kt1.io
 ```
 
-
-
-## Documentation
+## Implementation
 To export data from the KeyTelematics system an export task needs to be created. There are two options available:
 
 - HTTP
@@ -94,36 +122,6 @@ To export data from the KeyTelematics system an export task needs to be created.
 2. **Finish**: To finish the creation process, click `Finish`
 3. **Continue**: The export task is now ready to be consumed with the configured method
 
-
-## Credentials
-
-### HTTP Credentials
-
-To get the credentials for the HTTP method after creation, select the export task from the list. To the right the details for the task will be shown with a `Credentials` button.
-
-[[images/export_task_http_4.png|alt=export_task_http_4]]
- 
-To show the credentials modal, click on the `Credentials` button.
-
-[[images/export_task_http_5.png|alt=export_task_http_5]]
-
-Listed in the modal are the following:
-
-- The endpoint required to get the stream data from
-- The api key required for auth against the endpoint to access the stream data
-
-
-### Firehose Credentials
-
-To get the credentials for the Firehose method after creation, select the export task from the list. To the right the details for the task will be shown with a `Credentials` button.
-
-
-[[images/export_task_firehose_4.png|alt=export_task_firehose_4]]
-
-
-Listed in the modal are the following:
-
-- The AWS IAM policy required in order for the export task to write to the bucket
 
 ## Additional Options
 

@@ -1,3 +1,4 @@
+## Introduction
 To be able to interact with the Fleet api you need to be authenticated first. There are two way to do authenticated api calls again the api:
 
 - User credentials (login with username and password to get access token)
@@ -10,6 +11,16 @@ Install the `@key-telematics/fleet-api-client` NPM package into your project if 
 ```
 npm install @key-telematics/fleet-api-client
 ```
+
+## Credentials
+
+To authenticate against the api there are two ways to achieve this:
+
+- User Credentials
+- API Keys
+
+You can choose any one of those to implement but we recommend the API Key option for ease of use.
+
 
 ### User Credentials
 
