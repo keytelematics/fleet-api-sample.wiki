@@ -29,7 +29,7 @@ import { AuthClient, EntitiesClient } from '@key-telematics/fleet-api-client';
 Then add the following:
 ```
 const authClient = new AuthClient({
-    url: process.env.KEY_HOST
+    url: 'https://api.eu1.kt1.io/fleet/v2'
 });
 
 // response contains tokens needed
