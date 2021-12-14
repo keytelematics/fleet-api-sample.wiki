@@ -1,0 +1,1 @@
+[[images/footer.png|alt=footer]]
