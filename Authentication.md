@@ -6,12 +6,6 @@ To be able to interact with the Fleet api you need to be authenticated first. Th
 
 Without the `x-access-token` or `x-api-key` headers on api calls will result in the api calls be rejected with `401 Unauthorized` responses.
 
-Install the `@key-telematics/fleet-api-client` NPM package into your project if you have not yet.
-
-```
-npm install @key-telematics/fleet-api-client
-```
-
 ## Credentials
 
 To authenticate against the api there are two ways to achieve this:

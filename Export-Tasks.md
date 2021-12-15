@@ -77,21 +77,21 @@ To export data from the KeyTelematics system an export task needs to be created.
 
 [[images/export_task_http.png|alt=export_task_http]]
 
-1. **Name**: enter the name of the export task
-2. **Mode**: select the `HTTP` mode from the list
-3. **Client**: enter the client name and select it from the list
+1. **Name**: Enter the name of the export task
+2. **Mode**: Select the `HTTP` mode from the list
+3. **Client**: Enter the client name and select it from the list
 4. **Next**: Click next
 
 [[images/export_task_http_2.png|alt=export_task_http_2]]
 
-1. **Documents**: select all the documents you want to get data for in the export task
-2. **Document Version**: select in the dropdown `v2 (Latest)` to use the latest version of export task documents
-3. **Assets**: type the asset name in the field or type 'Any Vehicle' to use all Vehicle assets
+1. **Documents**: Select all the documents you want to get data for in the export task
+2. **Document Version**: Select in the dropdown `v2 (Latest)` to use the latest version of export task documents
+3. **Assets**: Type the asset name in the field or type 'Any Vehicle' to use all Vehicle assets
 4. **Next**: Click next
 
 [[images/export_task_http_3.png|alt=export_task_http_3]]
 
-1. **Review**: review all the options chosen in previous steps
+1. **Review**: Review all the options chosen in previous steps
 2. **Finish**: To finish the creation process, click `Finish`
 3. **Continue**: The export task is now ready to be consumed with the configured method
 
@@ -99,25 +99,25 @@ To export data from the KeyTelematics system an export task needs to be created.
 
 [[images/export_task_firehose.png|alt=export_task_firehose]]
 
-1. **Name**: enter the name of the export task
-2. **Mode**: select the `Firehose` mode from the list
+1. **Name**: Enter the name of the export task
+2. **Mode**: Select the `Firehose` mode from the list
 3. **Next**: Click next
 
 [[images/export_task_firehose_2.png|alt=export_task_firehose_2]]
 
-1. **Documents**: select all the documents you want to get data for in the export task
-2. **Document Version**: select in the dropdown `v2 (Latest)` to use the latest version of export task documents
-3. **Clients**: type the client name in the field or type 'Any' to use all clients
-4. **Endpoint Type**: select in the dropdown `HTTP` or `S3` if you want to download the data from an S3 bucket
-5. **Destination URL**: enter the destination url where the data from firehose needs to be posted to
-6. **Access Key (optional)**: enter a access key created by you to use for validation purpose on the destination url when data is posted to validate the data is coming from the export task, else reject the post
-7. **Content Encoding**: select from the dropdown `GZIP` if the content should be gzipped else select `Disabled` if not required
-8. **Paramaters (optional)**, enter parameters that need to be sent along to the destination url in the headers of the request, seperated with new lines
+1. **Documents**: Select all the documents you want to get data for in the export task
+2. **Document Version**: Select in the dropdown `v2 (Latest)` to use the latest version of export task documents
+3. **Clients**: Type the client name in the field or type 'Any' to use all clients
+4. **Endpoint Type**: Select in the dropdown `HTTP` or `S3` if you want to download the data from an S3 bucket
+5. **Destination URL**: Enter the destination url where the data from firehose needs to be posted to
+6. **Access Key (optional)**: Enter a access key created by you to use for validation purpose on the destination url when data is posted to validate the data is coming from the export task, else reject the post
+7. **Content Encoding**: Select from the dropdown `GZIP` if the content should be gzipped else select `Disabled` if not required
+8. **Paramaters (optional)**: Enter parameters that need to be sent along to the destination url in the headers of the request, seperated with new lines
 9. **Next**: Click next
 
 [[images/export_task_firehose_3.png|alt=export_task_firehose_3]]
 
-1. **Review**: review all the options chosen in previous steps
+1. **Review**: Review all the options chosen in previous steps
 2. **Finish**: To finish the creation process, click `Finish`
 3. **Continue**: The export task is now ready to be consumed with the configured method
 
@@ -143,7 +143,7 @@ connection: keep-alive
 
 ## Examples
 
-Example of the request needed to successfully consume a batch of the stream.
+Example of the request needed to successfully consume a batch of the stream data.
 
 First get the data from the stream and process the results. 
 
@@ -160,3 +160,24 @@ curl --request DELETE \
   --url https://exporttaskdomain/v2/stream/{GET_response.id}\
   --header 'x-access-token: KeyProvidedToken'
 ```
+
+Repeat the `GET` operation until the `id` field is `undefined` or not in the response with `items` array being empty, this way you know that you have reached the end of the stream batches and there are no more data to consume.
+
+
+## AWS Firehose Notice
+
+When making use of the firehose export task implementation the following applies or the batch wont be consumed successfully
+
+After consuming the batch data you need to return a `HTTP 200` response.
+
+With the `HTTP 200` response you need to return in the body:
+```
+{
+    // The request id received from the batch by firehose
+    'requestId': '123456',
+
+    // The timestamp when the batch was consumed by your app
+    'timestamp': 123213213
+}
+```
+Only after returning this will Firehose mark the batch as `delivered successfully` in AWS.
