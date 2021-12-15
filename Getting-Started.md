@@ -6,6 +6,10 @@ git clone https://github.com/keytelematics/fleet-api-sample.git
 
 When cloned you can use any editor to open the project, VS Code is highly recommended. After opening the project first install the dependencies.
 
+```
+npm install
+```
+
 ## Setup
 
 ### Step 1
