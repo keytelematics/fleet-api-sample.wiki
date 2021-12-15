@@ -1,10 +1,10 @@
-To make use of this project you first need to clone the repo to you computer.
+To make use of this project you first need to clone the repo.
 
 ```
 git clone https://github.com/keytelematics/fleet-api-sample.git
 ```
 
-When cloned you can use any editor to open the project, VS Code is highly recommended. After opening the project fist install the dependencies.
+When cloned you can use any editor to open the project, VS Code is highly recommended. After opening the project first install the dependencies.
 
 ## Setup
 
