@@ -62,6 +62,22 @@ The project will start up with `nodemon` on port `5000`. The project will start 
 
 That concludes the setup of the project and needed files to run the project.
 
+## What is the Pull and Push commands?
+
+The `pull` command will do the following:
+
+1. It will fetch `assets` and `devices` once over HTTP with throttle handling in place for `429 Too many request`.
+2. Then it will fetch `telemetry` from the export-task in a continues `while` loop first sending a `GET` request and then a `DELETE` request end of the batch consume, and repeat if there are more data. All this happens over HTTP with `axios` and it functions like a `polling` mechanism.
+
+The `push` command will do the following:
+
+1. It will fetch `assets` and `devices` once over HTTP with throttle handling in place for `429 Too many request`.
+2. It will setup a endpoint called `/firehose` and wait for `telemetry` to be posted to it from AWS firehose.
+
+
+The push method is preferred over the pull method for the reason of that no polling mechanism needs to be built that would put strain on server infrastructure on a interval. The push method will post `telemetry` data as its available to the endpoint configured to get the latest data. Its the easier and faster approach over the pull methood.
+
+
 ## Formats
 
 
