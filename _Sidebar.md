@@ -9,7 +9,9 @@
 # Getting Started	
  [Setup](Getting-Started#Setup)
 
- [What are the Pull and Push commands?](Getting-Started#What-are-the-Pull-and-Push-commands)
+ [What are Push and Pull?](Getting-Started#What-are-Push-and-Pull)
+
+ [What should I use Push or Pull](Getting-Started#What-should-I-use-Push-or-Pull)
 
  [Formats](Getting-Started#Formats)	
 
