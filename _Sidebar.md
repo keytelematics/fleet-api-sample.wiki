@@ -1,35 +1,36 @@
 # Overview
+
 ### [Home](Home)	 
 
- [Introduction](Introduction)	
+ [Introduction](Home#Introduction)	
 
- [Swagger](Swagger)	
+ [Swagger](Home#Swagger)	
 
 # Getting Started	
- [Setup](Setup)
+ [Setup](Getting-Started#Setup)
 
- [Formats](Formats)	
+ [Formats](Getting-Started#Formats)	
 
 
 # API Authentication	
- [Introduction](Introduction)	
+ [Introduction](Authentication#Introduction)	
 
- [Credentials](Credentials)	
+ [Credentials](Authentication#Credentials)	
 
 # Export Tasks	
  [Introduction](Export-Tasks#Introduction)	
 
- [Authentication](Authentication)
+ [Authentication](Export-Tasks#Authentication)
 
- [Credentials](Credentials)
+ [Credentials](Export-Tasks#Credentials)
 
- [Implementation](Implementation)	
+ [Implementation](Export-Tasks#Implementation)	
 
- [Additional Options](Additional-Options)
+ [Additional Options](Export-Tasks#Additional-Options)
 
- [Examples](Examples)
+ [Examples](Export-Tasks#Examples)
 
- [AWS Firehose Notice](AWS-Firehose-Notice)
+ [AWS Firehose Notice](Export-Tasks#AWS-Firehose-Notice)
 
-# High Definition Exports	
- [Introduction](High-Definition-Exports)	
+# High Definition Exports
+[Information](High-Definition-Raw-Exports)	
