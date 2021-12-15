@@ -17,7 +17,7 @@
  [Credentials](Credentials)	
 
 # Export Tasks	
- [Introduction](Introduction)	
+ [Introduction](Export-Tasks#Introduction)	
 
  [Authentication](Authentication)
 
