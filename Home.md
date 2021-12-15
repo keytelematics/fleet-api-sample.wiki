@@ -1,4 +1,4 @@
-[[images/logo.png|alt=logo]]
+[[images/logo_white.png|alt=logo]]
 ## Introduction
 Welcome to the Key Telematics Sample project wiki. This wiki outlines the sample project setup and data structures returned by the Fleet API and offers examples of usage and also demonstrating how to handle throttling responses.
 
