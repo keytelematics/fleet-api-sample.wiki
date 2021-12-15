@@ -11,7 +11,7 @@
 
  [What are Push and Pull?](Getting-Started#What-are-Push-and-Pull)
 
- [Why should I use Push or Pull](Getting-Started#Why-should-I-use-Push-or-Pull)
+ [Why should I use Push or Pull?](Getting-Started#Why-should-I-use-Push-or-Pull)
 
  [Formats](Getting-Started#Formats)	
 
