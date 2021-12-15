@@ -75,7 +75,7 @@ The `pull command` will do the following:
 1. It will fetch `assets` and `devices` once over HTTP with throttle handling in place for `429 Too many request`.
 2. Then it will fetch `telemetry` from the export-task in a continues `while` loop first sending a `GET` request and then a `DELETE` request end of the batch consume, and repeat if there are more data. All this happens over HTTP with `axios` and it functions like a `polling` mechanism.
 
-## What should I use Push or Pull?
+## Why should I use Push or Pull?
 
 The `push method` is preferred over the `pull method`, because there is no need to implement api calls and polling mechanisms that would need to call the server continuously and put strain on server infrastructure. 
 
