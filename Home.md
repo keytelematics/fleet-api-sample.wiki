@@ -6,11 +6,11 @@ The aim of this sample project is to demonstrate how to integrate with the Fleet
 
 The project was built using:
 
-- Nodejs
-- ExpressJS
-- Typescript
-- Axios
-- @key-telematics/fleet-api-client
+- [Nodejs](https://nodejs.org/en/)
+- [ExpressJS](https://expressjs.com/)
+- [Typescript](https://www.typescriptlang.org/)
+- [Axios](https://axios-http.com/docs/intro)
+- [@key-telematics/fleet-api-client](https://www.npmjs.com/package/@key-telematics/fleet-api-client)
 
 
 Documentation on the API can be found here: https://www.keytelematics.com/docs/fleet-api/v2/
