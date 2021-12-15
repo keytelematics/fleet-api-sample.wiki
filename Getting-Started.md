@@ -62,7 +62,7 @@ The project will start up with `nodemon` on port `5000`. The project will start 
 
 That concludes the setup of the project and needed files to run the project.
 
-## What is the Pull and Push commands?
+## What are the Pull and Push commands?
 
 The `pull` command will do the following:
 
