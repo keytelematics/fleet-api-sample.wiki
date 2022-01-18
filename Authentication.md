@@ -1,10 +1,12 @@
 ## Introduction
-To be able to interact with the Fleet api you need to be authenticated first. There are two way to do authenticated api calls again the api:
+To be able to interact with the Fleet API you need to be authenticated first. There are two way to do authenticated API calls again the API:
 
 - User credentials (login with username and password to get access token)
 - API Key (Created in the Fleet UI for a specific user)
 
 Without the `x-access-token` or `x-api-key` headers on api calls will result in the api calls be rejected with `401 Unauthorized` responses.
+
+Documentation on the API can be found here: https://www.keytelematics.com/docs/fleet-api/v2/
 
 ## Credentials
 

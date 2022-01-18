@@ -97,29 +97,7 @@ To export data from the KeyTelematics system an export task needs to be created.
 
 ### Firehose Method
 
-[[images/export_task_firehose.png|alt=export_task_firehose]]
-
-1. **Name**: Enter the name of the export task
-2. **Mode**: Select the `Firehose` mode from the list
-3. **Next**: Click next
-
-[[images/export_task_firehose_2.png|alt=export_task_firehose_2]]
-
-1. **Documents**: Select all the documents you want to get data for in the export task
-2. **Document Version**: Select in the dropdown `v2 (Latest)` to use the latest version of export task documents
-3. **Clients**: Type the client name in the field or type 'Any' to use all clients
-4. **Endpoint Type**: Select in the dropdown `HTTP` or `S3` if you want to download the data from an S3 bucket
-5. **Destination URL**: Enter the destination url where the data from firehose needs to be posted to
-6. **Access Key (optional)**: Enter a access key created by you to use for validation purpose on the destination url when data is posted to validate the data is coming from the export task, else reject the post
-7. **Content Encoding**: Select from the dropdown `GZIP` if the content should be gzipped else select `Disabled` if not required
-8. **Paramaters (optional)**: Enter parameters that need to be sent along to the destination url in the headers of the request, seperated with new lines
-9. **Next**: Click next
-
-[[images/export_task_firehose_3.png|alt=export_task_firehose_3]]
-
-1. **Review**: Review all the options chosen in previous steps
-2. **Finish**: To finish the creation process, click `Finish`
-3. **Continue**: The export task is now ready to be consumed with the configured method
+To make use of this method please get in touch with your System Administrator or the KeyTelematics team.
 
 
 ## Additional Options

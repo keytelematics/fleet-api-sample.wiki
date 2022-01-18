@@ -16,12 +16,12 @@
  [Formats](Getting-Started#Formats)	
 
 
-# API Authentication	
+# Fleet API	
  [Introduction](Authentication#Introduction)	
 
  [Credentials](Authentication#Credentials)	
 
-# Export Tasks	
+# Export Tasks - Http & Firehose	
  [Introduction](Export-Tasks#Introduction)	
 
  [Authentication](Export-Tasks#Authentication)
