@@ -22,19 +22,19 @@
  [Credentials](Fleet-API#Credentials)	
 
 # Export Tasks - Http & Firehose	
- [Introduction](Export-Tasks-‐Http-&-Firehose#Introduction)	
+ [Introduction](Export-Tasks-‐-Http-&-Firehose#Introduction)	
 
- [Authentication](Export-Tasks-‐Http-&-Firehose#Authentication)
+ [Authentication](Export-Tasks-‐-Http-&-Firehose#Authentication)
 
- [Credentials](Export-Tasks-‐Http-&-Firehose#Credentials)
+ [Credentials](Export-Tasks-‐-Http-&-Firehose#Credentials)
 
- [Implementation](Export-Tasks-‐Http-&-Firehose#Implementation)	
+ [Implementation](Export-Tasks-‐-Http-&-Firehose#Implementation)	
 
- [Additional Options](Export-Tasks-‐Http-&-Firehose#Additional-Options)
+ [Additional Options](Export-Tasks-‐-Http-&-Firehose#Additional-Options)
 
- [Examples](Export-Tasks-‐Http-&-Firehose#Examples)
+ [Examples](Export-Tasks-‐-Http-&-Firehose#Examples)
 
- [AWS Firehose Notice](Export-Tasks-‐Http-&-Firehose#AWS-Firehose-Notice)
+ [AWS Firehose Notice](Export-Tasks-‐-Http-&-Firehose#AWS-Firehose-Notice)
 
 # High Definition Exports
 [Information](High-Definition-Raw-Exports)	
