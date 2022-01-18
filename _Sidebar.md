@@ -17,9 +17,9 @@
 
 
 # Fleet API	
- [Introduction](Authentication#Introduction)	
+ [Introduction](Fleet-API#Introduction)	
 
- [Credentials](Authentication#Credentials)	
+ [Credentials](Fleet-API#Credentials)	
 
 # Export Tasks - Http & Firehose	
  [Introduction](Export-Tasks#Introduction)	
